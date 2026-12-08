@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add KDP Preflight & Bleed Fixer (2026-12-09).
 - New banner with logos, CTA, badges and follow buttons.
 
 ## 2026-10-17

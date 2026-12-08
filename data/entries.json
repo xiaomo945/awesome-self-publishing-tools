@@ -126,6 +126,15 @@
     "price_checked": "2026-10-17"
   },
   {
+    "category": "format",
+    "name": "KDP Preflight & Bleed Fixer (by the author)",
+    "url": "https://kdp.useaitools.net/",
+    "price": "freemium",
+    "price_note": "Free local browser preview (first 3 pages) and 300-DPI paperback cover spine calculator; Pro unlocks full-book export at $7.99/mo or $29 lifetime per their pricing page.",
+    "description": "Browser-local PDF interior bleed fixer, alternating gutter margin checker, and 300-DPI paperback cover spine generator for Amazon KDP.",
+    "price_checked": "2026-12-09"
+  },
+  {
     "category": "design",
     "name": "Affinity",
     "url": "https://www.affinity.studio/",

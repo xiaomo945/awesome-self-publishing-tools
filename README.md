@@ -67,6 +67,7 @@ Tools that catch errors and make text clearer. They do not replace a human edito
 Turn a manuscript into ebook and print-ready files, and check them.
 
 - [Calibre](https://calibre-ebook.com/) `free` - Ebook manager and converter. Handy for checking and converting ebook files. **Price:** Free and open source (GPL-3.0).
+- [KDP Preflight & Bleed Fixer (by the author)](https://kdp.useaitools.net/) `freemium` - Browser-local PDF interior bleed fixer, alternating gutter margin checker, and 300-DPI paperback cover spine generator for Amazon KDP. **Price:** Free local browser preview (first 3 pages) and 300-DPI paperback cover spine calculator; Pro unlocks full-book export at $7.99/mo or $29 lifetime per their pricing page.
 - [Kindle Previewer](https://kdp.amazon.com/en_US/help/topic/G202131170) `free` - Shows how your ebook will look on Kindle devices before you publish. **Price:** Free desktop app from Amazon.
 - [Pandoc](https://pandoc.org/) `free` - Converts between document formats, such as Markdown to EPUB. Command line. **Price:** Free and open source (GPL-2.0).
 - [Sigil](https://sigil-ebook.com/) `free` - EPUB editor for fixing the code of your ebook by hand. **Price:** Free and open source (GPL-3.0).
